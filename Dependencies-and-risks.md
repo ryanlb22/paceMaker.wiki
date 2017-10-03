@@ -1,0 +1,3 @@
+What could go wrong?
+Note the ways in which your project can be potentially derailed. Are there new frameworks you have to learn? Are you cross-duplicating this project for CST499 as well? Will the be a random API you need to rely on? How likely will you run into these problems?
+Example: “React is new to us, so we anticipate a bit of time before we’re fully productive with the technology. We also researched Twilio a bit and discovered that trial accounts can’t send to arbitrary numbers. Finally, as our app is deployed on Heroku, we have a hard dependency on Heroku functioning for our app to work.”
