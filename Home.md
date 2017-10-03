@@ -2,7 +2,7 @@
 
 
 ## Name: 
-The name of our project is paceMaker. _Can you keep up?_
+The name of our project is paceMaker. _We set the pace. Can you keep up?_
 
 
 ## Team: 
