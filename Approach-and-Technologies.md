@@ -1,5 +1,8 @@
 What will you be using to make this? 
 Do a bit of research into the technologies, toolchains, frameworks, and APIs that you will use. This list does not have to be exhaustive -- you may pivot or discover more as you go -- but you must certainly include more than just “Git, Heroku, Flask, and C9”.  
+
+We aim to use several API's and construct a plethora of web applications
+
 Technologies: The project must involve a cloud-hosted service and a client (web and/or mobile). Otherwise groups are free to choose implementation technologies but are advised to apply technologies they are familiar with from coursework, either initial CST438 lectures or other CSUMB courses. 
 The project must integrate multiple technologies and capabilities, including some of: storage, user accounts, web, mobile, integrations with third party services, e.g. Facebook accounts API, Google Maps API, Twitter search API.
 You must draw up very high level System overview of technologies and platform that your team will be using. (see sample diagrams below). Please note that Github.com doesn’t allow you to load image on their Wiki.  You will have to upload your diagram on image hosting site like (http://photobucket.com/) and link it on Github Wiki page. 
