@@ -2,8 +2,7 @@
 
 
 ## Name: 
-What’s it called?
-Come up with a name for your project! Make sure it’s descriptive enough to communicate your idea in a few words or short phrase -- don’t use a moniker like “Project Red”.
+The name of our project is paceMaker. _Can you keep up?_
 
 
 ## Team: 
