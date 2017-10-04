@@ -12,9 +12,9 @@
 * Facebook API
   - Description: Allow Facebook's user login to connect to our application.
 * Edamam API
-  - Description: Allow users to look up recipes
+  - Description: Allow users to look up recipes.
 * Cloud Vision API
-   - Description: Grab contents on an image
+   - Description: Grab contents of an image.
 * Yelp API
   - Description: Get restaurants based on what the user searched.
 ## Software Diagram
