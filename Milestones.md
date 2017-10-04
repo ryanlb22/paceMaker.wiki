@@ -1,4 +1,4 @@
-Altogether, you will have at least 7 academic weeks (plus a Fall break week) to work on group project. To help you get there, you will have handins due every other week, each of which represents a milestone towards your final deliverable. You and your group should collectively decide the deliverables by each milestone.
+These are our milestones. Our group has collectively decided upon each milestone, and realize these are possible to accomplish within the timeframe.
 
 ## Milestone 1: 
 Middle of Oct: what will be the foundation?
