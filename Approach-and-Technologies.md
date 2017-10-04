@@ -9,7 +9,7 @@
   - Description: We will use Heroku in order to host our application.
 * Web Client
   - Description: CSS/Javascript will be used to layout the front-end of the application.
-* User Login:
-  - Description: We will use the Facebook API in order to allow users to connect to our application.
-
-
+* Facebook API
+  - Description: Allow Facebook's user login to connect to our application.
+* Yelp API
+  - Description: Get restaurants based on what the user searched.
