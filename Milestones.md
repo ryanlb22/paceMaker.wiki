@@ -13,5 +13,4 @@ We aim to have more of our major features completed by this timeframe. This mean
 ## Milestone 3
 Due End of Nov: 
 
-You should aim to complete finishing touches by this date. For the most part, you should not be starting on major new user stories; you may complete 2-3 small ones. Odds are, many of you will have bugs in your project; you should also allocate time towards fixing these. 
-Example: “Finishing things up, we will spend the last two weeks fixing interaction bugs in our app. It is also at this point we’d like to add in email and SMS to our chatbot -- we believe these will be simple finishing touches. If time permits, we’d also like to add inline links and image parsing.”
+By this time, we hope to complete finishing touches. We will be completing smaller user stories, and fixing any bugs. At this time, we may consider adding an option to log in with Facebook. That way, users can share the recipes they like or want to try. They might even be able to just share a link.
