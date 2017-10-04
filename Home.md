@@ -15,7 +15,7 @@
   - Slack: @mlacroix
 * Kristine Yvonne Laranjo
   - Email: klaranjo@csumb.edu
-  - Github: 
+  - Github: https://github.com/Kristine92
   - Slack: 
 
 
