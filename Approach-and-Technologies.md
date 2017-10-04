@@ -4,7 +4,7 @@
 * Git
   - Description: We will use Git to collaborate effectively.
 * Node/Express
-  - Description: 
+  - Description: Front-end frameworks
 * Heroku
   - Description: We will use Heroku in order to host our application.
 * Web Client
