@@ -13,3 +13,5 @@
   - Description: Allow Facebook's user login to connect to our application.
 * Yelp API
   - Description: Get restaurants based on what the user searched.
+## Software Diagram
+![](https://imgur.com/a/R1QdM)
