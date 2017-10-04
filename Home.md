@@ -11,8 +11,8 @@
   - Slack: @rlebon22
 * Monique La Croix
   - Email: mlacroix@csumb.edu
-  - Github: 
-  - Slack: 
+  - Github: https://github.com/moniquelac
+  - Slack: @mlacroix
 * Kristine Yvonne Laranjo
   - Email: klaranjo@csumb.edu
   - Github: 
