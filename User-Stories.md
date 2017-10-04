@@ -1,14 +1,14 @@
-# User Story #1)
+# User Story #1) As a user, I should be able to upload a picture and search for it based on food
 
-# User Story #2)
+# User Story #2) As a user, I should be able to save the recipe for further viewing
 
-# User Story #3)
+# User Story #3) As a user, the website should be visually appealing
 
-# User Story #4)
+# User Story #4) As a user, I should be able to log in via facebook
 
-# User Story #5)
+# User Story #5) As a user, I should be able to share the recipe via facebook
 
-# User Story #6)
+# User Story #6) As a user, I should be able to see more than one recipe
 
 # User Story #7)
 
