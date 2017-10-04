@@ -1,7 +1,8 @@
 These are our milestones. Our group has collectively decided upon each milestone, and realize these are possible to accomplish within the timeframe.
 
 ## Milestone 1: 
-Middle of Oct: what will be the foundation?
+Middle of Oct: 
+
 By this time we hope to have the foundation set and ready. This means we will be setting up a server and client, with hopefully one or two basic user stories completed. The base of the website is to start with a search bar, that allows the user to enter a food of their choice. Once the search begins, corresponding recipes will be shown. Our first goal is to get the API working with the search term. We can polish it up and add some more features by the second milestone.
 
 ## Milestone 2
