@@ -1,4 +1,3 @@
-What are the pieces of software that you will produce?
-Write down the software you will have completed by the end of the project.
-
-Example: “We aim to deliver a real-time chat app accessible from the browser. The chat app will provide social login to allow users to easily identify themselves, and feature a butler-like chatbot with an attitude, which enables users to do tasks like email and SMS.”
+* We aim to deliver an application that will search for recipes based off of an image. The app will allow users to use their own photos of food to find recipes for that particular dish.
+* We aim to deliver a system in which users must log in with Facebook in order to use our application.
+* Users can choose to save recipes that they have found.
