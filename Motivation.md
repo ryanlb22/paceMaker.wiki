@@ -1,5 +1,2 @@
-Why are you making this?
-Create a short statement that justifies why you’ll be working on this. Whether there is a real-world problem, or this is just for fun or exploration, write that down here.
-Example: “We’ve used many group communication apps, but couldn’t find one that had all the integrations in a bot that we wanted, so we aim to build one that’s better.”
-
-We are motivated by our school, and the challenges that they give to us.
+Among our many brilliant ideas, we felt strongest about this one. Who doesn't love food?! We were motivated by our passion for food, and know that users would also enjoy this idea. 
+In addition to our own motivation, since this is a school project, our class was the original motivation. The push to challenge ourselves only encourages us further.
