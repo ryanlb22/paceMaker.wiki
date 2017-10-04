@@ -1,4 +1,4 @@
-# User Story #1) As a user, I should be able to upload a picture and search for it based on food
+# User Story #1) As a user, I should be able to upload a picture and search for it based on the picture
 
 # User Story #2) As a user, I should be able to save the recipe for further viewing
 
