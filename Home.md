@@ -8,7 +8,7 @@
 * Ryan Lebon
   - Email: rlebon@csumb.edu
   - Github: https://github.com/Ryanbbq
-  - Slack: @rlebon
+  - Slack: @rlebon22
 * Monique La Croix
   - Email: mlacroix@csumb.edu
   - Github: 
