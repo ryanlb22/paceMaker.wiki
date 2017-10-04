@@ -16,7 +16,7 @@
 * Kristine Yvonne Laranjo
   - Email: klaranjo@csumb.edu
   - Github: https://github.com/Kristine92
-  - Slack: 
+  - Slack: @klaranjo
 
 
  
