@@ -1,3 +1,3 @@
 Among our many brilliant ideas, we felt strongest about this one. Who doesn't love food?! We were motivated by our passion for food, and know that users would also enjoy this idea. The way they will get to search for recipes, and eventually through the use of an image, is different from other websites. We want the users to feel just as excited about food and cooking as we are. 
 
-In addition to our own motivation, since this is a school project, our class was the original motivation. The drive to get a good grade and challenge ourselves only encourages us further.
+In addition to our own motivation, since this is a school project, our class was the original motivation. We stay driven by wanting to do well in the course, learning new programming skills, and challenging ourselves through this project.
