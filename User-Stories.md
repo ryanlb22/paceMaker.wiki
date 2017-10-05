@@ -2,6 +2,8 @@
 - Search bar/button should always be visible and on the screen.
 - When I press the search button, images should be displayed on the screen.
 - Images should relate to what the user searched for.
+- The file I upload can be in any image file format.
+- I should be able to see the contents of the image I uploaded.
 
 # User Story #2) As a user, I should be able to save the recipe for further viewing.
 - I should be able to click a button and my recipe will download as a ".pdf" 👍
@@ -22,8 +24,8 @@
 # User Story #7) As a user, I should be able to find restaurants based on what I've searched.
 - Search restaurants bar/button should be visible at all times.
 - Restaurants should pertain to what I've searched for.
-- When I search for restaurants, a list of restaurants near me should be displayed.
-- The list of restaurants should be gathered in real-time.
+- When I search for restaurants that have the certain dish, a list of restaurants near me should be displayed.
+- The list of restaurants should .
 - I should be able to click on a restaurant and get more information.
 
 # User Story #8) As a user, I should be able to save recipes/restaurants as my list of favorites.
