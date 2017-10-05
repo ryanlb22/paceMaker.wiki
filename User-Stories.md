@@ -10,21 +10,35 @@
 - If not that then what about a screenshot?
 - Save the file to a site
 - I should be able to upload the recipe.
+- When I click on a recipe, it should display a list of ingredients.
 
-# User Story #3) As a user, I should be able to login as a guest.
-- Login, lets use facebook api for this 💯 If not facebook, php my admin
-- Can we get started already
-
-# User Story #4) As a user, I should be able to login via facebook.
+# User Story #3) As a user, I should be able to login via facebook.
 - Login with facebook button should be present.
 - Login takes me to facebook login oAuth.
 - Profile picture is pulled from facebook.
 - Real name is pulled from facebook.
 - Real name and picture is shown at all times when I login.
 
-# User Story #5) As a user, I should be able to share the recipe via facebook.
+# User Story #4) As a user, I should be able to login regularly (without facebook).
+- Guest login should be displayed alongside facebook.
+- Username and password should be visible upon logging in, always.
+- On login, username and password should be authenticated.
+- On successfully logging in, user is greeted and brought to the main page.
+- I should be able to retry username/password if not authenticated.
 
-# User Story #6) As a user, I should be able to see more than one recipe.
+# User Story #5) As a user, I should be able to share the recipe via facebook.
+- User should already be logged in via facebook.
+- I should always see the share option when looking through a recipe.
+- When I click on the share option, a text box should be displayed to add a comment when sharing.
+- On clicking on the submit button, it should share the recipe on facebook.
+- User is notified that recipe has been shared.
+
+# User Story #6) As a user, I should be able to create an account.
+- On login, there should be an option to sign up for an account.
+- I should be able to add in necessary information (ie username and password).
+- Upon submitting, php mydmin should verify that the username isn't taken.
+- On successfully creating an account, I should be taken to the main page.
+- If username is already taken, user should be notified and able to type a different username.
 
 # User Story #7) As a user, I should be able to find restaurants based on what I've searched.
 - Search restaurants bar/button should be visible at all times.
