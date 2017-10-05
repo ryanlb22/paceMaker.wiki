@@ -16,6 +16,11 @@
 - Can we get started already
 
 # User Story #4) As a user, I should be able to login via facebook.
+- Login with facebook button should be present.
+- Login takes me to facebook login oAuth.
+- Profile picture is pulled from facebook.
+- Real name is pulled from facebook.
+- Real name and picture is shown at all times when I login.
 
 # User Story #5) As a user, I should be able to share the recipe via facebook.
 
