@@ -20,9 +20,29 @@
 # User Story #6) As a user, I should be able to see more than one recipe.
 
 # User Story #7) As a user, I should be able to find restaurants based on what I've searched.
+- Search restaurants bar/button should be visible at all times.
+- Restaurants should pertain to what I've searched for.
+- When I search for restaurants, a list of restaurants near me should be displayed.
+- The list of restaurants should be gathered in real-time.
+- I should be able to click on a restaurant and get more information.
 
-# User Story #8) As a user, I should be able to save restaurants as my list of favorites.
+# User Story #8) As a user, I should be able to save recipes/restaurants as my list of favorites.
+- The favorites category is displayed at all times.
+- I should be able to click on the favorites icon.
+- My list of favorites should be displayed, if any.
+- I should be able to click on a favorite recipe/restaurant and it will bring up more information.
+- I can click on a recipe/restaurant and add it to my favorites.
 
 # User Story #9) As a user, I should be able to create a grocery list of ingredients.
+- The grocery list category should be displayed at all times.
+- I should be able to click on the categories icon.
+- The list of ingredients should be displayed, if any.
+- I should be able to update the grocery list.
+- I should be able to remove anything from the grocery list.
 
 # User Story #10) As a user, I should be able to search videos on how to make a certain dish.
+- I should be able to search for videos on a type of dish.
+- The videos I search for relate to the type of dish, if any.
+- I should see the search bar/button at all times.
+- I should be able to watch the videos I clicked on.
+- I can save videos to watch for later.
