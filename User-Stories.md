@@ -1,4 +1,7 @@
 # User Story #1) As a user, I should be able to upload a picture and search for related images based on the picture.
+- Search bar/button should always be visible and on the screen.
+- When I press the search button, images should be displayed on the screen.
+- Images should relate to what the user searched for.
 
 # User Story #2) As a user, I should be able to save the recipe for further viewing.
 
