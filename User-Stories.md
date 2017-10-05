@@ -23,9 +23,9 @@
 
 # User Story #7) As a user, I should be able to find restaurants based on what I've searched.
 - Search restaurants bar/button should be visible at all times.
-- Restaurants should pertain to what I've searched for.
+- Restaurants should pertain to what I've searched for, if any.
 - When I search for restaurants that have the certain dish, a list of restaurants near me should be displayed.
-- The list of restaurants should .
+- The list of restaurants are organized based on the user's preference.
 - I should be able to click on a restaurant and get more information.
 
 # User Story #8) As a user, I should be able to save recipes/restaurants as my list of favorites.
