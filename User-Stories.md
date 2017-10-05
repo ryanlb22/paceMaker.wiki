@@ -4,8 +4,14 @@
 - Images should relate to what the user searched for.
 
 # User Story #2) As a user, I should be able to save the recipe for further viewing.
+- I should be able to click a button and my recipe will download as a ".pdf" 👍
+- If not that then what about a screenshot?
+- Save the file to a site
+- I should be able to upload the recipe.
 
 # User Story #3) As a user, I should be able to login as a guest.
+- Login, lets use facebook api for this 💯 If not facebook, php my admin
+- Can we get started already
 
 # User Story #4) As a user, I should be able to login via facebook.
 
