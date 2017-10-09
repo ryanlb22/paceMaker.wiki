@@ -18,4 +18,4 @@
 * Yelp API
   - Description: Get restaurants based on what the user searched.
 ## Software Diagram
-<a href="https://imgur.com/a/R1QdM">Software Diagram</a>
+<a href="https://imgur.com/a/fljr8">Software Diagram</a>
