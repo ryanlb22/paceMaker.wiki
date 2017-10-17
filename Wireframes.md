@@ -1,5 +1,4 @@
-**These are the Wireframes for our project.**
-
+<p align="center"><b>These are the Wireframes for our project.</b></p>
 
 ### Login and Create Account
 ![](https://recipe.mybalsamiq.com/mockups/6240633.png?key=624ce6c82793e5e0f16b717d556709cfb538c8fc)
