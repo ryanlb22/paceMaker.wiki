@@ -19,5 +19,4 @@
   - Description: Get restaurants based on what the user searched.
 ## Software Diagram
 ![](https://imgur.com/a/fljr8)
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/fljr8"><a href="//imgur.com/fljr8"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 <a href="https://imgur.com/a/fljr8">Software Diagram</a>
