@@ -1,1 +1,1 @@
-Those go here
+![](https://recipe.mybalsamiq.com/mockups/6240633.png?key=624ce6c82793e5e0f16b717d556709cfb538c8fc)Those go here
