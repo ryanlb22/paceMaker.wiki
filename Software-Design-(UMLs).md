@@ -11,4 +11,4 @@ UML go here
 ![](http://i64.tinypic.com/14wgln8.jpg)
 
 ### Recipe Search Use Case
-![](https://gyazo.com/996bdfecda7f13299dd9a536bf2d32bb)
+![](http://i68.tinypic.com/2lbdgmp.jpg)
