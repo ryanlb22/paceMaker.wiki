@@ -19,7 +19,7 @@
 ![](https://recipe.mybalsamiq.com/mockups/6243153.png?key=26a207b3b8a0bab632b779e3ace9a4c7c8971af3)
 
 ### Favorites
-![] (https://recipe.mybalsamiq.com/mockups/6244992.png?key=46c47820db43d82a2fae9490a5d00a26575ca24f)
+![](https://recipe.mybalsamiq.com/mockups/6244992.png?key=46c47820db43d82a2fae9490a5d00a26575ca24f)
 
 ### Restaurants
-![] (https://recipe.mybalsamiq.com/mockups/6247235.png?key=56d30faf37216477a054f29c7832e8f03789750d)
+![](https://recipe.mybalsamiq.com/mockups/6247235.png?key=56d30faf37216477a054f29c7832e8f03789750d)
