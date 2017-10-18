@@ -1,4 +1,5 @@
 UML go here
 ![](https://i.imgur.com/oxIuuyz.png)
 
-![](http://tinypic.com/r/foq9g0/9)
+###Login Sequence Diagram
+![](http://i64.tinypic.com/foq9g0.jpg)
