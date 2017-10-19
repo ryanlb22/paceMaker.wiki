@@ -12,6 +12,8 @@ This diagram shows the site's interaction among the tables and database.
 
 ### Account Use Case
 ![](http://i64.tinypic.com/14wgln8.jpg)
+Brian Little: This Use Case diagram shows the different events that can take place involving a User's account.
 
 ### Recipe Search Use Case
 ![](http://i68.tinypic.com/2lbdgmp.jpg)
+Brian Little: This Use Case diagram shows the different events that can take place when searching for recipes.
