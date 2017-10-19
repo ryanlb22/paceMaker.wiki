@@ -1,6 +1,9 @@
 ### Class Diagrams
 ![](https://i.imgur.com/oxIuuyz.png)
 
+![](https://imgur.com/PmPIokR.png)
+This diagram shows the site's interaction among the tables and database.
+
 ### Login Sequence Diagram
 ![](http://i64.tinypic.com/foq9g0.jpg)
 
