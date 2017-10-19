@@ -1,11 +1,14 @@
 ### Class Diagrams
 ![](https://i.imgur.com/oxIuuyz.png)
+
 Ryan LeBon: This diagram shows the relationship for each API we will be using.
 
 ![](https://imgur.com/KWtGmnp.jpg)
+
 The above diagram demonstrates the classes for the Login, Account information, and Registration as well as how they each relate.
 
 ![](https://imgur.com/PmPIokR.png)
+
 This diagram shows the site's interaction among the tables and database.
 
 ### Login Sequence Diagram
