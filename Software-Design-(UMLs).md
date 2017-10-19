@@ -12,9 +12,11 @@ The above diagram demonstrates the classes for the Login, Account information, a
 This diagram shows the site's interaction among the tables and database.
 
 ### Login Sequence Diagram
+This diagram shows the interactions of when a user logs in to the app.
 ![](http://i64.tinypic.com/foq9g0.jpg)
 
 ### Search Sequence Diagram
+This diagram shows the interactions of when a user searches for a dish.
 ![](http://i67.tinypic.com/33bpw04.jpg)
 
 ### Account Use Case
