@@ -15,7 +15,5 @@
   - Description: Allow users to look up recipes.
 * Cloud Vision API
    - Description: Grab contents of an image.
-* Yelp API
-  - Description: Get restaurants based on what the user searched.
 ## Software Diagram
 ![](https://i.imgur.com/Xl8H3mE.png)
