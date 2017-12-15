@@ -40,18 +40,18 @@
 - On successfully creating an account, I should be taken to the main page.
 - If username is already taken, user should be notified and able to type a different username.
 
-# User Story #7) As a user, I should be able to find restaurants based on what I've searched.
-- Search restaurants bar/button should be visible at all times.
-- Restaurants should pertain to what I've searched for, if any.
-- When I search for restaurants that have the certain dish, a list of restaurants near me should be displayed.
-- The list of restaurants are organized based on the user's preference.
-- I should be able to click on a restaurant and get more information.
+# User Story #7) As a user, I should be able to find related content based on what I've searched.
+- Search bar/button should be visible at all times.
+- The content/results should pertain to what I've searched for.
+- When I search for certain foods pertaining to a certain dish, a list of recipes near me should be displayed.
+- The list of recipes are nicely organized or displayed.
+- I should be able to click on a recipe and get more information.
 
-# User Story #8) As a user, I should be able to save recipes/restaurants as my list of favorites.
+# User Story #8) As a user, I should be able to save recipes as my list of favorites.
 - The favorites category is displayed at all times.
 - I should be able to click on the favorites icon.
 - My list of favorites should be displayed, if any.
-- I should be able to click on a favorite recipe/restaurant and it will bring up more information.
+- I should be able to click on a favorite recipe and it will bring up more information.
 - I can click on a recipe/restaurant and add it to my favorites.
 
 # User Story #9) As a user, I should be able to see a grocery list of ingredients.
