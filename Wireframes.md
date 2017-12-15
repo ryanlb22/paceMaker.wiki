@@ -21,5 +21,5 @@
 ### Favorites
 ![](https://recipe.mybalsamiq.com/mockups/6244992.png?key=46c47820db43d82a2fae9490a5d00a26575ca24f)
 
-### Restaurants
-![](https://recipe.mybalsamiq.com/mockups/6247235.png?key=56d30faf37216477a054f29c7832e8f03789750d)
+### All Results
+![](http://i65.tinypic.com/dmfu6g.jpg)
