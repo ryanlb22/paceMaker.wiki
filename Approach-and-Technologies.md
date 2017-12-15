@@ -9,8 +9,6 @@
   - Description: We will use Heroku in order to host our application.
 * Web Client
   - Description: CSS/Javascript will be used to layout the front-end of the application.
-* Facebook API
-  - Description: Allow Facebook's user login to connect to our application.
 * Edamam API
   - Description: Allow users to look up recipes.
 * Cloud Vision API
