@@ -12,26 +12,26 @@
 - I should be able to upload the recipe.
 - When I click on a recipe, it should display a list of ingredients.
 
-# User Story #3) As a user, I should be able to login via Facebook.
-- Login with Facebook button should be present.
-- Login takes me to Facebook login OAuth.
-- Profile picture is pulled from Facebook.
-- Real name is pulled from Facebook.
-- Real name and picture is shown at all times when I login.
+# User Story #3) As a user, I should be able to login or register.
+- Login page with button should be present.
+- Able to use a username.
+- Able to enter their name.
+- Either I can login with an account or make an account.
+- With an account, I can access more.
 
-# User Story #4) As a user, I should be able to log in regularly (without Facebook).
-- Guest login should be displayed alongside Facebook.
+# User Story #4) As a user, I should be able to log in regularly.
+- Guest login should be displayed.
 - Username and password should be visible upon logging in, always.
 - On login, username and password should be authenticated.
 - On successfully logging in, the user is greeted and brought to the main page.
 - I should be able to retry username/password if not authenticated.
 
-# User Story #5) As a user, I should be able to share the recipe via Facebook.
-- User should already be logged in via Facebook.
+# User Story #5) As a user, I should be able to share the recipe.
+- User should already be logged in.
 - I should always see the share option when looking through a recipe.
 - When I click on the share option, a text box should be displayed to add a comment when sharing.
-- On clicking on the submit button, it should share the recipe on facebook.
-- User is notified that recipe has been shared.
+- On clicking on the submit button, it should share the recipe.
+- User knows that recipe has been shared.
 
 # User Story #6) As a user, I should be able to create an account.
 - On login, there should be an option to sign up for an account.
@@ -54,11 +54,11 @@
 - I should be able to click on a favorite recipe/restaurant and it will bring up more information.
 - I can click on a recipe/restaurant and add it to my favorites.
 
-# User Story #9) As a user, I should be able to create a grocery list of ingredients.
-- The grocery list category should be displayed at all times.
-- I should be able to click on the categories icon.
+# User Story #9) As a user, I should be able to see a grocery list of ingredients.
+- The grocery list should be displayed at all times on that webpage.
+- I should be able to click on the icon.
 - The list of ingredients should be displayed, if any.
-- I should be able to update the grocery list.
+- I should be able to see the grocery list on a new page.
 - I should be able to remove anything from the grocery list.
 
 # User Story #10) As a user, I should be able to search videos on how to make a certain dish.
