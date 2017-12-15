@@ -16,7 +16,7 @@
 ![](https://recipe.mybalsamiq.com/mockups/6246452.png?key=880eb99f693123755c66c03bfb1b0ce1ed121835)
 
 ### Recipe Videos
-![](https://recipe.mybalsamiq.com/mockups/6243153.png?key=26a207b3b8a0bab632b779e3ace9a4c7c8971af3)
+![](http://i63.tinypic.com/fmmhzr.jpg)
 
 ### Favorites
 ![](https://recipe.mybalsamiq.com/mockups/6244992.png?key=46c47820db43d82a2fae9490a5d00a26575ca24f)
